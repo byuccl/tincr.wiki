@@ -5,10 +5,9 @@
 1. [Download](https://eclipse.org/downloads/) and install Eclipse
 1. Install the [Dynamic Languages Toolkit](https://eclipse.org/dltk/) Tcl plugin for Eclipse
   1. In Eclipse, navigate to "Help" -> "Install new software..."
-  1. In the drop down labeled "Work with:", select "Mars - http://download.eclipse.org/releases/mars"
-  1. In the resulting table, expand "Programming Languages"
-  1. Check the box next to "Dynamic Languages Toolkit - TCL Development Tools"
-  1. Proceed through the rest of the installer, restarting when prompted
+  1. In the dropdown labeled "Work with:", select "Mars - http://download.eclipse.org/releases/mars"
+  1. Expand "Programming Languages" and check the box next to "Dynamic Languages Toolkit - TCL Development Tools"
+  1. Proceed through the rest of the installer, restart when prompted
 1. Clone the Tincr repo from GitHub
   1. In Eclipse, navigate to "File" -> "Import..."
   1. In the dialog that comes up, expand the folder "Git", select "Projects from Git", and press "Next"
@@ -26,7 +25,7 @@
   1. Press "Finish"
 1. Install Tincr
   1. Create an environment variable named TINCR_PATH and set it to the root of the local Tincr repo (i.e. "C:\code\git\tincr")
-  1. Copy "pkgIndex.tcl" from the "install" directory in the repo to the following directory in you Vivado installation: "<path to Vivado install>\tps\tcl\tcl8.5"
+  1. Copy "pkgIndex.tcl" from the "install" directory in the repo to the following directory in your Vivado installation: "<path to Vivado install>\tps\tcl\tcl8.5"
 
 A couple tips:
 * The `tincr::refresh_packages` command will reload all Tincr packages. This is useful when testing changes you've made to Tincr without needing to restart Vivado
