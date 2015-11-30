@@ -10,7 +10,6 @@ This wiki will provide information on the following topics:
 * [What is Tincr?](intro)
 * [How to setup Tincr](setup)
 * [How to use Tincr](usage)
-* [Set up a developer environment](devenv)
 * [Examples](examples)
 
 ### General Information ###
