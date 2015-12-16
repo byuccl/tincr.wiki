@@ -36,7 +36,11 @@ Please feel free to contribute to Tincr.
   1. Copy "pkgIndex.tcl" from the "install" directory in the repo to the following directory in your Vivado installation: "<path to Vivado install>\tps\tcl\tcl8.5"
 
 ## Submit a Pull Request ##
-
+Whenever features are added or bugs are fixed, these should be submitted via a pull request. Below outlines how to fix a bug in master using Eclipse:
+1. Make sure there is an issue filed for the work you will be doing. In this example, we will be fixing issue #1.
+1. Create a "topic branch".
+  1. Change to the branch that you would like to submit the fix to. In this case, I switched to "master".
+  1. Create a new branch from the current branch by right-clicking on the root node in Script Explorer
 
 ## Tips ##
 * The `tincr::refresh_packages` command will reload all Tincr packages. This is useful when testing changes you've made to Tincr without needing to restart Vivado
