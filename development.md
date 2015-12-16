@@ -35,7 +35,8 @@ Please feel free to contribute to Tincr.
   1. Create an environment variable named TINCR_PATH and set it to the root of the local Tincr repo (i.e. "C:\code\git\tincr")
   1. Copy "pkgIndex.tcl" from the "install" directory in the repo to the following directory in your Vivado installation: "<path to Vivado install>\tps\tcl\tcl8.5"
 
-## How to Submit a Pull Request ##
+## Submit a Pull Request ##
+
 
 ## Tips ##
 * The `tincr::refresh_packages` command will reload all Tincr packages. This is useful when testing changes you've made to Tincr without needing to restart Vivado
