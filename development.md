@@ -1,12 +1,13 @@
 # Developer Resources #
 
-Tincr is released under the GPL version 2 license.
+Tincr is released under the [GPL version 2 license](https://github.com/bradselw/tincr/blob/master/LICENSE).
 
 Please feel free to contribute to Tincr.
 
 * An excellent [tutorial](https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html) on Tcl 8.5
 * [Eclipse](http://www.eclipse.org/) has a Tcl plugin - it can be found in their [Dynamic Languages Toolkit](https://eclipse.org/dltk/)
 * Tincr adheres to the test-driven development (TDD) software development process - it comes with a framework for executing [unit tests](tincr_test)
+* A great [resource](http://www.vogella.com/tutorials/EclipseGit/article.html) for using Eclipse with Git
 
 ## Set up Eclipse ##
 1. [Create an account](https://github.com/join) at GitHub.com
@@ -37,10 +38,26 @@ Please feel free to contribute to Tincr.
 
 ## Submit a Pull Request ##
 Whenever features are added or bugs are fixed, these should be submitted via a pull request. Below outlines how to fix a bug in master using Eclipse:
-1. Make sure there is an issue filed for the work you will be doing. In this example, we will be fixing issue #1.
-1. Create a "topic branch".
-  1. Change to the branch that you would like to submit the fix to. In this case, I switched to "master".
-  1. Create a new branch from the current branch by right-clicking on the root node in Script Explorer
+
+1. Make sure there is an issue filed for the work you will be doing. In this example, we will be fixing [issue #1](https://github.com/bradselw/tincr/issues/1)
+1. Create a "topic branch"
+  1. Change to the branch that you would like to submit the fix to. In this case, I switched to "master"
+  1. Create a new branch from the current branch
+    1. Right-click on the root node in Script Explorer
+    1. Team -> Switch To -> New Branch...
+    [[images/eclipse_new_branch_context_menu.png]]
+    1. Give the branch a name and check "Configure upstream for push and pull"
+    [[images/eclipse_new_branch_form.png]]
+    1. Click "Finish"
+1. Make your changes
+1. Commit your changes and push to remote
+  1. Right-click on the root node in Script Explorer
+  1. Team -> Commit...
+  [[images/eclipse_commit_context_menu.png]]
+  1. Fill out the form: First line should be a short description, the rest should be a longer description
+  [[images/eclipse_commit_form.png]]
+  1. Click "Commit and Push" to commit your changes to your local branch and push to the remote server
+  1. Click "Ok" on the summary page
 
 ## Tips ##
 * The `tincr::refresh_packages` command will reload all Tincr packages. This is useful when testing changes you've made to Tincr without needing to restart Vivado
