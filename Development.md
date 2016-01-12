@@ -23,7 +23,7 @@ Please feel free to [contribute](Pull-Requests) to Tincr.
   1. In Eclipse, navigate to "File" -> "Import..."
   1. In the dialog that comes up, expand the folder "Git", select "Projects from Git", and press "Next"
   1. Select "Clone URI" and press "Next"
-  1. Paste the following into the "URI" textbox: "https://github.com/<username>/tincr.git" (replace <username> with your GitHub username)
+  1. Paste the following into the "URI" textbox: "https://github.com/{username}/tincr.git" (replace {username} with your GitHub username)
   1. Enter your GitHub credentials if you wish and press "Next"
   1. Select the branches you want to clone and press "Next"
   1. Enter the directory where you want to clone the repo (i.e. "C:\code\git\tincr") and press "Next"
