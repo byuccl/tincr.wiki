@@ -14,10 +14,10 @@ This wiki will provide information on the following topics:
 
 ### General Information ###
 * [Release Notes](Release-Notes)
-* [Feature List](features)
+* [Feature List](Features)
 * [Unit Tests](tincr_test)
-* [Developer Resources](development)
+* [Developer Resources](Development)
 
 ### Advanced Topics ###
-* [Caching](caching)
-* [Parallelization](parallel)
+* [Caching](Caching)
+* [Parallelization](Parallelization)
