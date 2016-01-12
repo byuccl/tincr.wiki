@@ -13,7 +13,7 @@ All of the examples listed in this section assume that you have a device loaded 
 vivado -mode tcl
 ~~~~~~
 
-If you are using the GUI, place your cursor in the Tcl Console window at the bottom of the application (where it says "Type a Tcl command here"). Now that Vivado's Tcl console is open, the Tincr packages need to be imported ([Tincr must be installed first](setup)):
+If you are using the GUI, place your cursor in the Tcl Console window at the bottom of the application (where it says "Type a Tcl command here"). Now that Vivado's Tcl console is open, the Tincr packages need to be imported ([Tincr must be installed first](Setup-Tincr)):
 
 ~~~~~~
 :::tcl
