@@ -2,7 +2,7 @@
 
 Tincr is released under the [GPL version 2 license](https://github.com/bradselw/tincr/blob/master/LICENSE).
 
-Please feel free to contribute to Tincr.
+Please feel free to [contribute](Pull-Requests) to Tincr.
 
 * An excellent [tutorial](https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html) on Tcl 8.5
 * [Eclipse](http://www.eclipse.org/) has a Tcl plugin - it can be found in their [Dynamic Languages Toolkit](https://eclipse.org/dltk/)
