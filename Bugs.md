@@ -19,7 +19,4 @@ If we can't repro the bug, it won't get fixed. If you plan on submitting a pull 
 
 ## Submit a Bug Fix ##
 
-This section will walk through an example bug fix using Eclipse. It is the fix for the bug reported in the previous section.
-
-1. Create a topic branch for the bug fix.
-  1. Navigate to the branch where you would like to submit the fix. In this example, we want to fix a bug in master:
+Please [submit a pull request](Pull-Request) with your fix.
