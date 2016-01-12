@@ -14,14 +14,12 @@ Inside of the `<Vivado root>\tps\tcl\tcl8.5` directory, there is a file called `
 
 * `package require tincr`
     * Automatically loads the `tincr` Tcl package every time Vivado starts
-    * See [How to use Tincr][1]
+    * See [How to use Tincr](Usage)
 * `namespace import ::tincr::*`
     * Imports all commands in Tincr into the global namespace, overriding any duplicates
     * Must be called *after* loading the Tincr package
-    * See [How to use Tincr][1]
+    * See [How to use Tincr](Usage)
 * `set ::tincr::debug 1`
     * Sets Tincr's debug level to 1
     * The number '1' can be replaced with any number of debug level
     * Must be called *after* loading the Tincr package
-
-[1]:usage
