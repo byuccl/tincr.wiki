@@ -24,4 +24,4 @@ Requirements:
   [[images/eclipse_commit_form.png]]
   1. Click "Commit and Push" to commit your changes to your local branch and push to the remote server
   1. Click "Ok" on the summary page
-1. On
+1. Follow the instructions [here](https://help.github.com/articles/using-pull-requests/) to create a pull request on GitHub
