@@ -13,7 +13,7 @@ This wiki will provide information on the following topics:
 * [Examples](Examples)
 
 ### General Information ###
-* [Release Notes](release_notes)
+* [Release Notes](Release-Notes)
 * [Feature List](features)
 * [Unit Tests](tincr_test)
 * [Developer Resources](development)
