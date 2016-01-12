@@ -8,7 +8,7 @@ This wiki will provide information on the following topics:
 
 ### Getting Started ###
 * [What is Tincr?](Introduction)
-* [How to setup Tincr](setup)
+* [How to setup Tincr](Setup-Tincr)
 * [How to use Tincr](usage)
 * [Examples](examples)
 
