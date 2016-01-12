@@ -1,9 +1,11 @@
 ## Submit a Pull Request Using Eclipse ##
 Whenever features are added or bugs are fixed, these should be submitted via a pull request. This section outlines how to fix a bug in master using Eclipse.
 
-Requirements:
+### Requirements ###
 * A GitHub account
 * Eclipse (follow instructions [here](Development#set-up-eclipse) to set up Eclipse)
+
+### Instructions ###
 
 1. Make sure there is an issue filed for the work you will be doing. In this example, we will be fixing [issue #1](https://github.com/bradselw/tincr/issues/1)
 1. Create a "topic branch"
