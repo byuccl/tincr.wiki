@@ -31,7 +31,7 @@ The xc7k70tfbg484-3 part will be used in all examples in this section. If you do
 
 ### Included Scripts ###
 
-The Tincr distribution includes a [folder of demo scripts](https://sourceforge.net/p/tincr/code/HEAD/tree/trunk/demos). Each of these demos can be run by entering the following in a Windows command prompt:
+The Tincr distribution includes a [folder of demo scripts](https://github.com/bradselw/tincr/tree/master/demos). Each of these demos can be run by entering the following in a Windows command prompt:
 
 ~~~~~~
 vivado -mode tcl -source %TINCR_PATH%\demos\<demo>.tcl
@@ -91,4 +91,4 @@ select_objects [::tincr::nodes hops $node 3]
 
 If the GUI isn't already open, you will need to call the `start_gui` command first.
 
-Tincr includes a script demonstrating the nodes hop capability: [hop_nodes.tcl](https://sourceforge.net/p/tincr/code/HEAD/tree/trunk/demos/hop_nodes.tcl)
+Tincr includes a script demonstrating the nodes hop capability: [hop_nodes.tcl](https://github.com/bradselw/tincr/blob/master/demos/hop_nodes.tcl)
