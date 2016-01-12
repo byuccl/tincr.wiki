@@ -1,5 +1,9 @@
-## Submit a Pull Request ##
-Whenever features are added or bugs are fixed, these should be submitted via a pull request. Below outlines how to fix a bug in master using Eclipse:
+## Submit a Pull Request Using Eclipse ##
+Whenever features are added or bugs are fixed, these should be submitted via a pull request. This section outlines how to fix a bug in master using Eclipse.
+
+Requirements:
+* A GitHub account
+* Eclipse (follow instructions [here](Development#set-up-eclipse) to set up Eclipse)
 
 1. Make sure there is an issue filed for the work you will be doing. In this example, we will be fixing [issue #1](https://github.com/bradselw/tincr/issues/1)
 1. Create a "topic branch"
@@ -20,3 +24,4 @@ Whenever features are added or bugs are fixed, these should be submitted via a p
   [[images/eclipse_commit_form.png]]
   1. Click "Commit and Push" to commit your changes to your local branch and push to the remote server
   1. Click "Ok" on the summary page
+1. On
