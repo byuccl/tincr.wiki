@@ -22,7 +22,7 @@ You will probably want to keep your local and forked repos in sync with the orig
   1. Click "OK"
   1. Click "Change..." next to "URI"
   1. URI: `https://github.com/bradselw/tincr.git`
-  1. Leave default values for all other fields (User and Password should be your GitHub credentials)
+  1. Leave default values for all other fields (User and Password should be your GitHub credentials)<br/>
   [[images/eclipse_remote_repo_uri.png]]
   1. Click "Finish"
   1. Click "Save and Fetch"
@@ -32,6 +32,7 @@ You will probably want to keep your local and forked repos in sync with the orig
 This section describes how to merge changes from the official repository into your fork from Eclipse. For instructions on how to do this from a Git command line, see the [GitHub documentation](https://help.github.com/articles/merging-an-upstream-repository-into-your-fork/).
 
 To get the changes from the official repo into your forked repo, you will need to first merge the official repo to your local repo and then push the changes to your forked repo:
+
 [[images/git_merge_upstream_to_fork.png]]
 
 1. Merge the upstream repo with your local repo
