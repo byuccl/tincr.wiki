@@ -8,7 +8,7 @@ This section will describe how to configure a remote for a fork in Eclipse. For 
 
 A remote repository is a version of your project that is hosted on the Internet or network somewhere. If you followed the steps to [set up Eclipse with Tincr](Development#set-up-eclipse), you will be interacting with two remote repositories: the official repo hosted at <https://github.com/bradselw/tincr> and your own forked copy. Additionally, there is a local (not remote) repo that you have cloned to your machine.
 
-You will probably want to keep your forked repo in sync with the original so that you can receive updates that have been pushed to that repo. The way to do that using Eclipse is to configure a remote for the official repo:
+You will probably want to keep your local and forked repos in sync with the original so that you can receive updates that have been pushed to the original. The way to do that using Eclipse is to configure a remote for the official repo:
 
 1. In Eclipse, open the Git Repositories view
   1. Right-click on the root of the local repo
