@@ -43,8 +43,8 @@ Please feel free to [contribute](Pull-Requests) to Tincr.
 ## More Information ##
 
 * [Working with Forks](Forks)
-* [Bugs](Pull-Requests)
 * [Pull requests](Pull-Requests)
+* [Bugs](Bugs)
 
 ## Tips ##
 * The `tincr::refresh_packages` command will reload all Tincr packages. This is useful when testing changes you've made to Tincr without needing to restart Vivado
