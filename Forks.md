@@ -6,7 +6,25 @@ In GitHub, a [fork](https://help.github.com/articles/github-glossary/#fork) is "
 
 This section will describe how to configure a remote for a fork in Eclipse. For instructions on how to do this from a Git command line, see the [official GitHub documentation](https://help.github.com/articles/working-with-forks/#configuring-a-remote-for-a-fork).
 
-A remote 
+A remote repository is a version of your project that is hosted on the Internet or network somewhere. If you followed the steps to [set up Eclipse with Tincr](Development#set-up-eclipse), you will be interacting with two remote repositories: the official repo hosted at <https://github.com/bradselw/tincr> and your own forked copy. Additionally, there is a local (not remote) repo that you have cloned to your machine.
+
+You will probably want to keep your forked repo in sync with the original so that you can receive updates that have been pushed to that repo. The way to do that using Eclipse is to configure a remote for the official repo:
+
+1. In Eclipse, open the Git Repositories view
+  1. Right-click on the root of the local repo
+  1. "Team" -> "Show in Repositories View"
+1. In the Git Repositories view, create a remote
+  1. Expand the `tincr` element
+  1. Right-click on "Remotes" -> "Create Remote..."
+1. Configure the remote
+  1. Remote name: `upstream`
+  1. Select `Configure fetch`
+  1. Click "OK"
+  1. Click "Change..." next to "URI"
+  1. URI: `https://github.com/bradselw/tincr.git`
+  1. Leave all other field default (User and Password should be your GitHub credentials)
+  1. Click "Finish"
+  1. Click "Save and Fetch"
 
 ## Merging an upstream repository into your fork ##
 
