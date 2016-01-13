@@ -23,6 +23,7 @@ You will probably want to keep your local and forked repos in sync with the orig
   1. Click "Change..." next to "URI"
   1. URI: `https://github.com/bradselw/tincr.git`
   1. Leave default values for all other fields (User and Password should be your GitHub credentials)
+  [[images/eclipse_remote_repo_uri.png]]
   1. Click "Finish"
   1. Click "Save and Fetch"
 
