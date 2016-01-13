@@ -18,7 +18,9 @@ Please feel free to [contribute](Pull-Requests) to Tincr.
   1. Expand "Programming Languages" and check the box next to "Dynamic Languages Toolkit - TCL Development Tools"
   1. Proceed through the rest of the installer, restart when prompted
 1. Fork the Tincr repo on GitHub
-  1. Follow the instructions [here](https://help.github.com/articles/fork-a-repo/) to fork the Tincr repo
+  1. [Log in to GitHub](https://github.com/login)
+  1. Navigate to the [official Tincr repo](https://github.com/bradselw/tincr)
+  1. Click the "Fork" button in the top right corner of the window
 1. Clone the Tincr repo from GitHub
   1. In Eclipse, navigate to "File" -> "Import..."
   1. In the dialog that comes up, expand the folder "Git", select "Projects from Git", and press "Next"
