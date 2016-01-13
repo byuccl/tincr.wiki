@@ -42,6 +42,7 @@ Please feel free to [contribute](Pull-Requests) to Tincr.
 
 ## More Information ##
 
+* [Working with Forks](Forks)
 * [Bugs](Pull-Requests)
 * [Pull requests](Pull-Requests)
 
