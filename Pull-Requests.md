@@ -3,11 +3,12 @@ Whenever features are added or bugs are fixed, these should be submitted via a p
 
 ### Requirements ###
 * A GitHub account
-* Eclipse (follow instructions [here](Development#set-up-eclipse) to set up Eclipse)
+* Eclipse installed and configured (follow instructions [here](Development#set-up-eclipse) to set up Eclipse)
 
 ### Instructions ###
 
 1. Make sure there is an issue filed for the work you will be doing. In this example, we will be fixing [issue #1](https://github.com/bradselw/tincr/issues/1)
+1. Make sure your master branch is in sync with the official repo
 1. Create a "topic branch"
   1. Change to the branch that you would like to submit the fix to. In this case, I switched to "master"
   1. Create a new branch from the current branch
