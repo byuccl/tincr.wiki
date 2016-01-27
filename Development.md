@@ -9,7 +9,7 @@ Please feel free to [contribute](Pull-Requests) to Tincr.
 * Tincr adheres to the test-driven development (TDD) software development process - it comes with a framework for executing [unit tests](tincr_test)
 * A great [resource](http://www.vogella.com/tutorials/EclipseGit/article.html) for using Eclipse with Git
 
-## Setup your IDE ##
+## Setup an IDE ##
 
 * [Visual Studio Code](Setup-Visual-Studio-Code) (Recommended)
 * [Eclipse](Setup-Eclipse)
