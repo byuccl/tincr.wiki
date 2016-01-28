@@ -11,8 +11,8 @@ Please feel free to [contribute](Pull-Requests) to Tincr.
 
 ## Setup an IDE ##
 
-* [Visual Studio Code](Setup-Visual-Studio-Code) (Recommended)
 * [Eclipse](Setup-Eclipse)
+* [Visual Studio Code](Setup-Visual-Studio-Code)
 
 ## More Information ##
 
