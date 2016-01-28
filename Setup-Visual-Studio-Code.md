@@ -17,7 +17,7 @@
     * VS Code will show a drop-down with all available extensions
   1. Find the extension labeled `TCL Language Support` and select it
     * You can type `tcl` to filter the set of results
-  1. Click on the download icon to install the extension (looks like a cloud)
+  1. Click on the ![download](https://cdn.rawgit.com/github/octicons/master/svg/cloud-download.svg) icon to install the extension
   1. Restart VS Code to enable the extension
 1. Clone the Tincr repository
   * If you already have a local Tincr repo, you can go on to the next step
