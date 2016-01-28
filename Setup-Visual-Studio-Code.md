@@ -2,7 +2,7 @@
 
 [Visual Studio Code](https://code.visualstudio.com/) is an open source source code editor developed by Microsoft for Windows, Linux and OS X. It includes support for debugging, embedded Git control, syntax highlighting, intelligent code completion, snippets, and code refactoring.
 
-## Use Tincr with VS Code ##
+## Setup Tincr in VS Code ##
 
 1. Install Git
   1. Download [Git](http://git-scm.com/download) for your platform
@@ -26,7 +26,13 @@
     * You can type `tcl` to filter the set of results
   1. Click on the ![download](https://cdn.rawgit.com/github/octicons/master/svg/cloud-download.svg) icon to install the extension
   1. Restart VS Code to enable the extension
-1. Access the Git features
+1. Open the Tincr directory
+  1. "File" -> "Open Folder..."
+  1. Navigate to the folder where you cloned Tincr (it will have a .git folder in it)
+  1. Press "Select Folder"
+
+## How to use VS Code ##
+
+* Pull changes from a remote
   1. Click on the ![Git](https://cdn.rawgit.com/Microsoft/vscode/master/src/vs/workbench/parts/git/browser/media/git.svg) icon
-  1. 
   
