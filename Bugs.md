@@ -6,7 +6,7 @@ To report a bug, please create an issue. Be as detailed as possible: include err
 
 **Description:** tincr::sites::has_alternate_types fails.  
 **Repro:**
-```
+```Tcl
 package require tincr
 link_design -part xc7k70tfbg484
 tincr::sites has_alternate_types [get_sites SLICE_X0Y0]
