@@ -10,6 +10,12 @@
     * [Linux](http://git-scm.com/download/linux)
     * [OS X](http://git-scm.com/download/mac)
   1. Follow the instructions
+    1. Be sure to either install Git Bash or add Git to your PATH
+1. Clone the Tincr repository
+  1. Open Git Bash (or a console if you didn't install it)
+  1. Navigate to the directory where you want to clone the repo (i.e. `cd D:/code`)
+    1. Note, Git will create a folder called `tincr` when we clone the repo
+  1. Clone the Tincr repo using this command: `git clone https://github.com/byuccl/tincr.git`
 1. Install Visual Studio Code
   1. Download [Visual Studio Code](https://code.visualstudio.com/) for your platform
     * [Windows](https://code.visualstudio.com/Docs/?dv=win)
@@ -25,10 +31,10 @@
     * You can type `tcl` to filter the set of results
   1. Click on the ![download](https://cdn.rawgit.com/github/octicons/master/svg/cloud-download.svg) icon to install the extension
   1. Restart VS Code to enable the extension
-1. Clone the Tincr repository
 1. Open the Tincr directory
   1. "File" -> "Open Folder..."
-  1. Navigate to the folder where you cloned Tincr (it will have a .git folder in it)
+  1. Navigate to the folder where you cloned Tincr (i.e. `D:\code\tincr`)
+    1. It will have a `.git` folder in it
   1. Press "Select Folder"
 
 ## How to use VS Code ##
