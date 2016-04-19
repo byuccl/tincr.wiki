@@ -4,6 +4,12 @@
 
 ## Setup Tincr in VS Code ##
 
+1. Install Git
+  1. Download [Git](http://git-scm.com/download) for your platform
+    * [Windows](http://git-scm.com/download/win)
+    * [Linux](http://git-scm.com/download/linux)
+    * [OS X](http://git-scm.com/download/mac)
+  1. Follow the instructions
 1. Install Visual Studio Code
   1. Download [Visual Studio Code](https://code.visualstudio.com/) for your platform
     * [Windows](https://code.visualstudio.com/Docs/?dv=win)
@@ -19,15 +25,6 @@
     * You can type `tcl` to filter the set of results
   1. Click on the ![download](https://cdn.rawgit.com/github/octicons/master/svg/cloud-download.svg) icon to install the extension
   1. Restart VS Code to enable the extension
-1. Install Git
-  1. Open VS Code
-  1. Click on the ![Git](https://cdn.rawgit.com/Microsoft/vscode/master/src/vs/workbench/parts/git/browser/media/git.svg) icon
-  1. If you don't already have Git installed, there will be a message in the left pane explaining how to obtain it
-  1. Alternatively, you can download [Git](http://git-scm.com/download) for your platform
-    * [Windows](http://git-scm.com/download/win)
-    * [Linux](http://git-scm.com/download/linux)
-    * [OS X](http://git-scm.com/download/mac)
-  1. Follow the instructions
 1. Clone the Tincr repository
 1. Open the Tincr directory
   1. "File" -> "Open Folder..."
