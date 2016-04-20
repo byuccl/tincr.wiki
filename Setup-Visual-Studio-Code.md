@@ -6,9 +6,9 @@
 
 1. Install Git
   1. Download [Git](http://git-scm.com/download) for your platform
-    * [Windows](http://git-scm.com/download/win)
-    * [Linux](http://git-scm.com/download/linux)
-    * [OS X](http://git-scm.com/download/mac)
+    * <a href="http://git-scm.com/download/win" target="_blank">Windows</a>
+    * <a href="http://git-scm.com/download/linux" target="_blank">Linux</a>
+    * <a href="http://git-scm.com/download/mac" target="_blank">OS X</a>
   1. Follow the instructions
     1. Be sure to either install Git Bash or add Git to your PATH
 1. Clone the Tincr repository
@@ -18,9 +18,9 @@
   1. Clone the Tincr repo using this command: `git clone https://github.com/byuccl/tincr.git`
 1. Install Visual Studio Code
   1. Download [Visual Studio Code](https://code.visualstudio.com/) for your platform
-    * [Windows](https://code.visualstudio.com/Docs/?dv=win)
-    * [Linux 64-bit](https://code.visualstudio.com/Docs/?dv=linux64) ([32-bit](https://code.visualstudio.com/Docs/?dv=linux32))
-    * [OS X](https://code.visualstudio.com/Docs/?dv=osx)
+    * <a href="https://code.visualstudio.com/Docs/?dv=win" target="_blank">Windows</a>
+    * <a href="https://code.visualstudio.com/Docs/?dv=linux64" target="_blank">Linux 64-bit</a> (<a href="https://code.visualstudio.com/Docs/?dv=linux32" target="_blank">32-bit</a>)
+    * <a href="https://code.visualstudio.com/Docs/?dv=osx" target="_blank">OS X</a>
   1. Follow the VS Code [setup documentation](https://code.visualstudio.com/Docs/editor/setup)
 1. Install the [TCL Language Support Extension](https://marketplace.visualstudio.com/items?itemName=rashwell.tcl)
   1. Open VS Code
