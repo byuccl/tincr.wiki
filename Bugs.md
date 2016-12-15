@@ -2,7 +2,7 @@
 
 ## Report a Bug ##
 
-To report a bug, please create an issue. Be as detailed as possible: include error messages and a clear d. In your issue, provide precise steps for reproducing the bug, the expected behavior, and the actual behavior. The following is a good example of a bug report:
+To report a bug, please create an issue. Be as detailed as possible: include error messages and a clear description of the bug. In your issue, provide precise steps for reproducing the bug, the expected behavior, and the actual behavior. The following is a good example of a bug report:
 
 **Description:** tincr::sites::has_alternate_types fails.  
 **Repro:**
