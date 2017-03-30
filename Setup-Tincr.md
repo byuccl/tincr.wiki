@@ -5,8 +5,10 @@
 Installing Tincr can be done in three simple steps:
 
 1. [Download](https://github.com/bradselw/tincr/archive/master.zip) the Tincr distribution to your machine.
-* Create an environment variable called `TINCR_PATH` and assign it the path of the root folder in the Tincr distribution you downloaded (i.e. the one that contains the `tincr` and `tincr_test` directories).
-* Copy the file `<Tincr root>\install\pkgIndex.tcl` to the directory `<Vivado root>\tps\tcl\tcl8.5` on your machine.
+2. Create an environment variable called `TINCR_PATH` and assign it the path of the root folder in the Tincr distribution you downloaded (i.e. the one that contains the `tincr` and `tincr_test` directories).
+3. Copy the file `<Tincr root>\install\pkgIndex.tcl` to the directory `<Vivado root>\tps\tcl\tcl8.5` on your machine.
+
+To verify that Tincr was installed correctly, open a new instance of Vivado in Tcl mode and type `package require tincr`. If Tincr is installed correctly, the message `0.0` should be printed to the console.
 
 ## `init.tcl` ##
 
