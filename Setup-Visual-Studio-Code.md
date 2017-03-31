@@ -4,7 +4,7 @@
 
 ## Setup Tincr in VS Code ##
 
-1. [Clone the Tincr repository](Clone_Tincr)
+1. [Clone the Tincr repository](Clone-Tincr)
 1. Install Visual Studio Code
     1. Download [Visual Studio Code](https://code.visualstudio.com/) for your platform
         * <a href="https://code.visualstudio.com/Docs/?dv=win" target="_blank">Windows</a>
