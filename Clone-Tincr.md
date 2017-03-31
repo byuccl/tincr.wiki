@@ -1,0 +1,2 @@
+# How to Clone Tincr
+
