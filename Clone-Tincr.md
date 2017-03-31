@@ -6,7 +6,8 @@
         * <a href="http://git-scm.com/download/linux" target="_blank">Linux</a>
         * <a href="http://git-scm.com/download/mac" target="_blank">OS X</a>
     1. Follow the instructions
-        1. Be sure to either install Git Bash or add Git to your PATH
+        * Be sure to either install Git Bash or add Git to your PATH
+        * It is recommended to install the Git Credential Manager if possible (will make authenticating with GitHub easier)
 1. Clone the Tincr repository
     1. Open Git Bash (or a console if you didn't install it)
     1. Navigate to the directory where you want to clone the repo (i.e. `cd D:/code`)
