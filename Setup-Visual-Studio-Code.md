@@ -13,18 +13,16 @@
     1. Follow the VS Code [setup documentation](https://code.visualstudio.com/Docs/editor/setup)
 1. Install the [TCL Language Support Extension](https://marketplace.visualstudio.com/items?itemName=rashwell.tcl)
     1. Open VS Code
-    1. Press F1 and type `ext install` in the pop-up
-    1. Select `Extensions: Install Extension` and press Enter
-        * VS Code will show a drop-down with all available extensions
-    1. Find the extension labeled `TCL Language Support` and select it
-        * You can type `tcl` to filter the set of results
-    1. Click on the ![download](https://cdn.rawgit.com/github/octicons/master/svg/cloud-download.svg) icon to install the extension
+    1. Click on the <img src="https://code.visualstudio.com/images/extension-gallery_extensions-view-icon.png" width="32" height="32" /> icon in the activity bar
+    1. Search for the extension titled `TCL` by `rashwell`
+    1. Click `Install`
     1. Restart VS Code to enable the extension
 1. Open the Tincr directory
     1. "File" -> "Open Folder..."
-    1. Navigate to the folder where you cloned Tincr (i.e. `D:\code\tincr`)
+    1. Navigate to the folder where you cloned Tincr (e.g. `D:\code\tincr`)
         1. It will have a `.git` folder in it
     1. Press "Select Folder"
+1. You're all set!
 
 ## How to use VS Code ##
 
