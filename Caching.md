@@ -2,7 +2,11 @@
 
 This section attempts to explain Tincr's caching structure and justify the design decisions made.
 
-In this context, a cache refers to an in-memory database that provides quick and easy look-up of static information that would otherwise be expensive to query from Vivado. Tincr has no restrictions on the type used to store this data, though it is recommended to use types that can have low access times and are easily serialized. For this purpose, many of the caches which come prepackaged with Tincr use the `array` construct, which has O(1) access, can be dumped to file using the `puts` command, and read from file using the `read` command.
+Tincr provides an in-memory database that provides quick and easy look-up of static information which would otherwise be expensive to query from Vivado. The tables of this database may or may not be persisted to disk, depending on how that table was defined.
+
+Rather than load the entire database into memory when the package is loaded, Tincr instead loads each table the first it is requested. The table is then kept in memory until either the Vivado session is ended, or the [`::tincr::cache::free`](https://github.com/byuccl/tincr/blob/master/tincr/cad/cache/cache.tcl#L124) is called on the cache.
+
+Tincr has no restrictions on the type used to store a table, though it is recommended to use types that can have low access times and are easily serialized. For these reasons, many of the tables which come prepackaged with Tincr are implemented via the `array` construct, which has O(1) access, can be dumped to file using the `puts` command, and read from file using the `read` command.
 
 Each cache has four scripts that can be implemented to control its behavior:
 
